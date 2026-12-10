@@ -12,6 +12,16 @@ GM NFT interactions are no longer based on legacy nodes.
 [https://docs.stargate.vechain.org/overview/nft-tiers](https://docs.stargate.vechain.org/overview/nft-tiers)
 {% endhint %}
 
+{% hint style="warning" %}
+#### Free Node-Based GM Upgrades Removed
+
+Following the passed [GM NFT Restructuring governance proposal](https://governance.vebetterdao.org/proposals/75038720567220222858668009486351918918041102591439864207390427194181587002606), **free GM NFT upgrades for VeChain Node holders have been removed** (all node tiers now map to Level 1 / Earth). This page is retained for historical reference only.
+
+* All previously paid B3TR donations and leftover upgrade credits remain preserved.
+* Previously attached nodes can be detached at any time without affecting paid B3TR upgrade progress.
+* See the updated [Voter Rewards documentation](../../vebetter/voter-rewards.md) for current GM NFT upgrade requirements and progressive reward weights.
+{% endhint %}
+
 As a VeChain Node holder, you have unique opportunities to enhance your participation in the ecosystem. By linking your VeChain Node to a Galaxy Member (GM) NFT, you can unlock additional rewards, boost your GM NFT level, and significantly increase your influence in governance.
 
 This guide explains how VeChain Node holders can link their nodes to GM NFTs, the benefits of doing so, and the steps to get started.
