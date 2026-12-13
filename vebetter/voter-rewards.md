@@ -12,34 +12,52 @@ To earn from either pool, you must cast a valid vote in a governance or allocati
 
 ## Galaxy Member NFT: Unlock Greater Rewards with Upgrades
 
+{% hint style="info" %}
+**GM NFT Restructuring Update**: Following the passed governance [proposal](https://governance.vebetterdao.org/proposals/75038720567220222858668009486351918918041102591439864207390427194181587002606), GM NFT reward weights now scale progressively across Levels 2–8, B3TR upgrade costs are lowered for Jupiter–Uranus, free node-based GM upgrades are removed for investment parity, and Levels 9–10 are temporarily paused pending a future supply-cap proposal.
+{% endhint %}
+
 VeBetter uses an upgradeable NFT system called the **Galaxy Member (GM) NFT** to reward committed community members. By holding a GM NFT and voting in a cycle, you become eligible to receive a portion of the **GM Rewards Pool**, which distributes 5% of weekly B3TR emissions.
 
 The **higher your GM NFT level**, the greater your **reward weight**, determining your share of the GM pool during that voting cycle.
 
 ### Unlocking GM NFT Levels
 
-There are **two ways** to upgrade your GM NFT:
+GM NFTs are upgraded exclusively by **donating B3TR to the DAO Treasury**. Free node-based GM upgrades have been removed to establish investment parity across all holders. All previously paid B3TR donations and leftover upgrade credits remain preserved, and any previously attached VeChain Node can be detached at any time without affecting paid upgrade progress.
 
 ### B3TR Requirements for Upgrades
 
-| **Level** | **Name** | **B3TR Required** | **Reward Weight** |
-| --------- | -------- | ----------------- | ----------------- |
-| **2**     | Moon     | 5,000 B3TR        | 1.1               |
-| **3**     | Mercury  | 12,500 B3TR       | 1.2               |
-| **4**     | Venus    | 25,000 B3TR       | 1.5               |
-| **5**     | Mars     | 50,000 B3TR       | 2                 |
-| **6**     | Jupiter  | 125,000 B3TR      | 2.5               |
-| **7**     | Saturn   | 250,000 B3TR      | 3                 |
-| **8**     | Uranus   | 1,250,000 B3TR    | 5                 |
-| **9**     | Neptune  | 2,500,000 B3TR    | 10                |
-| **10**    | Galaxy   | 12,500,000 B3TR   | 25                |
+| **Level** | **Name** | **B3TR per Step**  | **Cumulative B3TR** |
+| --------- | -------- | ------------------ | ------------------- |
+| **1**     | Earth    | 0 B3TR (Free mint) | 0 B3TR              |
+| **2**     | Moon     | 5,000 B3TR         | 5,000 B3TR          |
+| **3**     | Mercury  | 12,500 B3TR        | 17,500 B3TR         |
+| **4**     | Venus    | 25,000 B3TR        | 42,500 B3TR         |
+| **5**     | Mars     | 50,000 B3TR        | 92,500 B3TR         |
+| **6**     | Jupiter  | 80,000 B3TR        | 172,500 B3TR        |
+| **7**     | Saturn   | 130,000 B3TR       | 302,500 B3TR        |
+| **8**     | Uranus   | 210,000 B3TR       | 512,500 B3TR        |
+
+### Reward Weights by Level
+
+| **Level** | **Name** | **Reward Weight** | **Weight per 1,000 B3TR** |
+| --------- | -------- | ----------------- | ------------------------- |
+| **1**     | Earth    | --                | --                        |
+| **2**     | Moon     | 1                 | 0.200                     |
+| **3**     | Mercury  | 3.7               | 0.211                     |
+| **4**     | Venus    | 9.53              | 0.224                     |
+| **5**     | Mars     | 22.13             | 0.239                     |
+| **6**     | Jupiter  | 43.9              | 0.254                     |
+| **7**     | Saturn   | 82.1              | 0.271                     |
+| **8**     | Uranus   | 148.75            | 0.290                     |
+
+> **Note on Neptune (Level 9) & Galaxy (Level 10)**: Upgrade requirements for Levels 9 and 10 are temporarily set to **1,000,000,000 B3TR** (soft-locked) pending a future governance proposal introducing a supply-capped mechanism.
 
 ### Benefits of Upgrading Your GM NFT
 
 * **Maximized Rewards**:
-  * Higher GM NFT levels increase your **reward weight** in the GM Rewards Pool — earn more B3TR when you vote.
-* **Flexibility**:
-  * Use B3TR for upgrades or enjoy free upgrades as a VeChain Node holder.
+  * Higher GM NFT levels increase your **reward weight** in the GM Rewards Pool with an **8% progressive per-tier ROI bonus** across active levels (L2–L8).
+* **Investment Parity**:
+  * Every GM tier is backed by equal B3TR treasury commitments across all participants, keeping rewards fair and transparent.
 * **Dynamic Participation**:
   * Play an active role in VeBetter and get rewarded for your engagement across **both governance proposals and XAllocation votes**.
 
@@ -108,27 +126,27 @@ Where
 **Scenario:**
 
 * **GM Rewards Pool this cycle:** 50,000 B3TR
-* **User A:** Neptune-level GM (reward weight = 10), votes on **2 proposals**
-* **User B:** Mars-level GM (reward weight = 2), votes on **2 proposals**
-* **User C:** Galaxy-level GM (reward weight = 25), votes on **1 proposal**
+* **User A:** Jupiter-level GM (reward weight = 43.9), votes on **2 proposals**
+* **User B:** Mars-level GM (reward weight = 22.13), votes on **2 proposals**
+* **User C:** Uranus-level GM (reward weight = 148.75), votes on **1 proposal**
 
 **Total Reward Weight in the Cycle:**
 
-* User A:   $$10×2=20$$
-* User B:    $$2×2=4$$
-* User C:   $$25×1=25$$
-* Total Weight:  $$20+4+25=49$$
+* User A:   $$43.9×2=87.8$$
+* User B:   $$22.13×2=44.26$$
+* User C:   $$148.75×1=148.75$$
+* Total Weight:  $$87.8+44.26+148.75=280.81$$
 
 **Reward Calculations:**
 
 **User A:**\
-Reward = $${\frac{20}{49}\times 50,000 } = 20,408.16$$ B3TR
+Reward = $${\frac{87.8}{280.81}\times 50,000 } = 15,633.35$$ B3TR
 
 **User B:**\
-Reward = $${\frac{4}{49}\times 50,000 } = 4,081.63$$ B3TR
+Reward = $${\frac{44.26}{280.81}\times 50,000 } = 7,880.77$$ B3TR
 
 **User C:**\
-Reward = $${\frac{25}{49}\times 50,000 } = 25,510.20$$ B3TR
+Reward = $${\frac{148.75}{280.81}\times 50,000 } = 26,485.88$$ B3TR
 
 ## Quadratic Rewarding (disabled from round 23)
 
